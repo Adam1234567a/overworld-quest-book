@@ -1,12 +1,12 @@
 {
   "name": "Overworld Quest Book",
   "short_name": "Quest Book",
-  "description": "A personal Minecraft Overworld quest map.",
+  "description": "An FTB-inspired icon-based Minecraft quest map.",
   "start_url": "./",
   "display": "standalone",
   "orientation": "portrait",
-  "background_color": "#171512",
-  "theme_color": "#171512",
+  "background_color": "#151c24",
+  "theme_color": "#17212b",
   "icons": [
     {
       "src": "icon.svg",
