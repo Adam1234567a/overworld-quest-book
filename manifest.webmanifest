@@ -1,0 +1,18 @@
+{
+  "name": "Overworld Quest Book",
+  "short_name": "Quest Book",
+  "description": "A personal FTB-inspired Minecraft campaign quest book.",
+  "start_url": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#171512",
+  "theme_color": "#171512",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
