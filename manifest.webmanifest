@@ -1,11 +1,11 @@
 {
-  "name": "Overworld Quest Book",
+  "name": "Minecraft Adventure Quest Book",
   "short_name": "Quest Book",
-  "description": "An FTB-inspired icon-based Minecraft quest map.",
+  "description": "FTB-inspired Minecraft Adventure Quest Book covering the Overworld, Nether, End, and Final World Saga.",
   "start_url": "./",
   "display": "standalone",
   "orientation": "portrait",
-  "background_color": "#151c24",
+  "background_color": "#141c24",
   "theme_color": "#17212b",
   "icons": [
     {
