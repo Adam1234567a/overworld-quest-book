@@ -1,7 +1,7 @@
 {
   "name": "Overworld Quest Book",
   "short_name": "Quest Book",
-  "description": "A personal FTB-inspired Minecraft campaign quest book.",
+  "description": "A personal Minecraft Overworld quest map.",
   "start_url": "./",
   "display": "standalone",
   "orientation": "portrait",
